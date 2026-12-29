@@ -1,0 +1,19 @@
+{
+  "system": "milky_way",
+  "level": "etbw4:titan",
+  "name": "titan",
+  "translatable": "planet.etbw4_core.titan.name",
+  "orbit": "minecraft:the_end",
+  "oxygen": false,
+  "temperature": -180,
+  "distanceFromEarth": 1275,
+  "gravity": 1.35,
+  "kind": "moon",
+  "parent": "etbw4:saturn",
+  "visitable": true,
+  "textures": {
+    "planet": "etbw4_core:textures/planet/titan.png",
+    "planet_bar": "etbw4_core:textures/planet_bar/titan.png"
+  },
+  "systemDistanceLy": 0
+}

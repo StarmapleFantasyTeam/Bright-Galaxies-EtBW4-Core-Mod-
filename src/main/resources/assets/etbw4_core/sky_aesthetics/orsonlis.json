@@ -1,0 +1,65 @@
+{
+  "world": "etbw4:orsonlis",
+  "id": "etbw4_core:orsonlis_sky",
+  "cloud_settings": {
+    "cloud": false,
+    "cloud_height": 192
+  },
+  "fog_settings": {
+    "fog": true,
+    "fog_color": [
+      88,
+      110,
+      146
+    ]
+  },
+  "weather": false,
+  "sun": {
+    "texture": "etbw4_core:textures/sky/star_yellow.png",
+    "height": 100.0,
+    "size": 71.0
+  },
+  "sky_color": {
+    "sky_color": [
+      0.1725,
+      0.2275,
+      0.3294,
+      1.0
+    ]
+  },
+  "stars": {
+    "vanilla": false,
+    "moving_stars": false,
+    "count": 2400,
+    "all_days_visible": false,
+    "scale": 0.05,
+    "color": [
+      208,
+      220,
+      236
+    ]
+  },
+  "sky_objects": [
+    {
+      "texture": "etbw4_core:textures/sky/planet_saleia.png",
+      "blend": false,
+      "size": 2.25,
+      "rotation": [
+        24.0,
+        96.0,
+        0.0
+      ],
+      "object_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "height": 100,
+      "rotation_type": "STATIC"
+    }
+  ],
+  "light_settings": {
+    "forceBrightLightmap": false,
+    "constantAmbientLight": false
+  }
+}

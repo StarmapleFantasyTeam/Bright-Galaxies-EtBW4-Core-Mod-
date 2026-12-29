@@ -1,0 +1,57 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.8,
+  "downfall": 0.7,
+  "effects": {
+    "fog_color": 12107888,
+    "sky_color": 10138190,
+    "water_color": 6982266,
+    "water_fog_color": 5929578,
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    }
+  },
+  "spawners": {
+    "monster": [],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [
+      {
+        "type": "etbw4_core:glow_fish",
+        "weight": 10,
+        "minCount": 2,
+        "maxCount": 5
+      }
+    ],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": []
+  },
+  "features": [
+    [],
+    [
+      "etbw4:glow_lake"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "etbw4:saleia_firefly"
+    ],
+    [],
+    [],
+    [],
+    [],
+    []
+  ]
+}

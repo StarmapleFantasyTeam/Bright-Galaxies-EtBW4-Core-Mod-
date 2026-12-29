@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SMS",
+    " S "
+  ],
+  "key": {
+    "S": { "item": "etbw4_core:star_core" },
+    "M": { "item": "etbw4_core:star_jukebox_mk1" }
+  },
+  "result": { "id": "etbw4_core:star_jukebox_mk2", "count": 1 }
+}

@@ -1,0 +1,193 @@
+{
+  "clock": "minecraft:overworld",
+  "period_ticks": 43000,
+  "tracks": {
+    "minecraft:visual/sun_angle": {
+      "keyframes": [
+        {
+          "ticks": 21500,
+          "value": 360.0
+        },
+        {
+          "ticks": 21500,
+          "value": 0.0
+        }
+      ],
+      "ease": {
+        "cubic_bezier": [
+          0.362,
+          0.241,
+          0.638,
+          0.759
+        ]
+      }
+    },
+    "minecraft:visual/star_angle": {
+      "keyframes": [
+        {
+          "ticks": 21500,
+          "value": 360.0
+        },
+        {
+          "ticks": 21500,
+          "value": 0.0
+        }
+      ],
+      "ease": {
+        "cubic_bezier": [
+          0.362,
+          0.241,
+          0.638,
+          0.759
+        ]
+      }
+    },
+    "minecraft:visual/moon_angle": {
+      "keyframes": [
+        {
+          "ticks": 21500,
+          "value": 540.0
+        },
+        {
+          "ticks": 21500,
+          "value": 180.0
+        }
+      ],
+      "ease": {
+        "cubic_bezier": [
+          0.362,
+          0.241,
+          0.638,
+          0.759
+        ]
+      }
+    },
+    "minecraft:gameplay/sky_light_level": {
+      "keyframes": [
+        {
+          "ticks": 1792,
+          "value": 1.0
+        },
+        {
+          "ticks": 21500,
+          "value": 1.0
+        },
+        {
+          "ticks": 24188,
+          "value": 0.2667
+        },
+        {
+          "ticks": 41208,
+          "value": 0.2667
+        }
+      ],
+      "modifier": "multiply"
+    },
+    "minecraft:visual/sky_light_factor": {
+      "keyframes": [
+        {
+          "ticks": 1792,
+          "value": 1.0
+        },
+        {
+          "ticks": 21500,
+          "value": 1.0
+        },
+        {
+          "ticks": 24188,
+          "value": 0.36
+        },
+        {
+          "ticks": 41208,
+          "value": 0.36
+        }
+      ],
+      "modifier": "multiply"
+    },
+    "minecraft:visual/sky_light_color": {
+      "keyframes": [
+        {
+          "ticks": 1792,
+          "value": "#ffffff"
+        },
+        {
+          "ticks": 21500,
+          "value": "#ffffff"
+        },
+        {
+          "ticks": 24188,
+          "value": "#1a1636"
+        },
+        {
+          "ticks": 41208,
+          "value": "#1a1636"
+        }
+      ],
+      "modifier": "multiply"
+    },
+    "minecraft:visual/sky_color": {
+      "keyframes": [
+        {
+          "ticks": 1792,
+          "value": "#ffffff"
+        },
+        {
+          "ticks": 21500,
+          "value": "#ffffff"
+        },
+        {
+          "ticks": 24188,
+          "value": "#1a1636"
+        },
+        {
+          "ticks": 41208,
+          "value": "#1a1636"
+        }
+      ],
+      "modifier": "multiply"
+    },
+    "minecraft:visual/fog_color": {
+      "keyframes": [
+        {
+          "ticks": 1792,
+          "value": "#ffffff"
+        },
+        {
+          "ticks": 21500,
+          "value": "#ffffff"
+        },
+        {
+          "ticks": 24188,
+          "value": "#2b2440"
+        },
+        {
+          "ticks": 41208,
+          "value": "#2b2440"
+        }
+      ],
+      "modifier": "multiply"
+    },
+    "minecraft:visual/star_brightness": {
+      "keyframes": [
+        {
+          "ticks": 2688,
+          "value": 0.0
+        },
+        {
+          "ticks": 20604,
+          "value": 0.0
+        },
+        {
+          "ticks": 24188,
+          "value": 0.7
+        },
+        {
+          "ticks": 40312,
+          "value": 0.7
+        }
+      ],
+      "modifier": "maximum"
+    }
+  },
+  "_hint": "毒蚀星：昼长 43000 tick；近日点(t=0) 恒星视大小 2.06 倍/均温 80℃，远日点(t=21500) 0.73 倍/均温 30℃（视大小动态由 Etbw4SkyProfile 的 sizeScale 实现）"
+}

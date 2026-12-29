@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "erupting=false": {
+      "model": "etbw4_core:block/kausia_geyser"
+    },
+    "erupting=true": {
+      "model": "etbw4_core:block/kausia_geyser"
+    }
+  }
+}

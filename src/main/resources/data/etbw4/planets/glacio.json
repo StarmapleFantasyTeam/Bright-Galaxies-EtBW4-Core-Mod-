@@ -1,0 +1,19 @@
+{
+  "system": "milky_way",
+  "level": "etbw4:proxima_b",
+  "name": "glacio",
+  "translatable": "planet.etbw4_core.glacio.name",
+  "orbit": "minecraft:the_end",
+  "oxygen": true,
+  "temperature": 12,
+  "distanceFromEarth": 0,
+  "systemDistanceLy": 0,
+  "gravity": 9.81,
+  "kind": "planet",
+  "visitable": true,
+  "textures": {
+    "planet": "etbw4_core:textures/planet/proxima_b.png",
+    "planet_bar": "etbw4_core:textures/planet_bar/proxima_b.png"
+  },
+  "description": "霜原星（Glacio）：绕红矮星比邻星（M5.5Ve）公转的寒冷类地行星（参考 1.20.1 版 Ad Astra 霜原星并扩展重制，取代原比邻星 b 定位）。潮汐锁定，地表覆冰原与霜冻林地，白昼短暂回暖、夜晚骤降严寒；天空可见巨大的红矮星与南门二双星 A/B 两颗很小的黄色恒星。飞船工厂所在地，群星征途的起点。"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "etbw4_core:windrite_block"
+    }
+  ],
+  "result": {
+    "id": "etbw4_core:windrite_shards",
+    "count": 9
+  }
+}

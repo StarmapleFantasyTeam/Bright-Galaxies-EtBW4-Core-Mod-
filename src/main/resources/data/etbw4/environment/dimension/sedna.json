@@ -1,0 +1,14 @@
+{
+  "_comment": "塞德娜：重力 0.27/9.81、无大气、热=-1.0（-261°C 归一化下限）。etbw4 天气系统双轨保留。",
+  "attributes": {
+    "unbound:gameplay/gravity": 0.0275,
+    "unbound:gameplay/breathable": false,
+    "unbound:gameplay/heat": -1.0,
+    "minecraft:visual/sky_color": "#3a2e30",
+    "minecraft:visual/fog_color": "#5c4a4c"
+  },
+  "timelines": [
+    "etbw4:sedna"
+  ],
+  "default_clock": "minecraft:overworld"
+}

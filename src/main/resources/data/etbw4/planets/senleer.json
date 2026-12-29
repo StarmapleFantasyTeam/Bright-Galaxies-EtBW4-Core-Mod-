@@ -1,0 +1,19 @@
+{
+  "system": "milky_way",
+  "level": "etbw4:senleer",
+  "name": "senleer",
+  "translatable": "planet.etbw4_core.senleer.name",
+  "orbit": "minecraft:the_end",
+  "oxygen": false,
+  "temperature": -180,
+  "distanceFromEarth": 1433533800,
+  "systemDistanceLy": 500,
+  "gravity": 24.5,
+  "kind": "gas_giant",
+  "visitable": false,
+  "textures": {
+    "planet": "etbw4_core:textures/planet/senleer.png",
+    "planet_bar": "etbw4_core:textures/planet_bar/senleer.png"
+  },
+  "description": "森勒尔（Senleer）：500 光年外独立恒星系统的气态巨行星，青绿色与浅黄色相间的条纹云带（纹路密度 13%）。浓密的氢氦大气，云顶约 -180°C，风暴持续数年不歇。不可登陆：跃迁功能对其封锁；其冰霜卫星寒涡星可前往。"
+}

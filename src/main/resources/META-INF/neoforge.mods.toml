@@ -1,0 +1,52 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+showAsResourcePack=false
+
+# mixin 配置声明（FML 4.0.44 唯一识别格式：顶层 [[mixins]] 表，每项 config 键；
+# [[mods]] 内的 mixins=["..."] 列表不会被读取——14031 误改、14034.3 实锤修复）
+[[mixins]]
+config = "etbw4_core.mixins.json"
+
+[[mods]]
+modId="etbw4_core"
+version="${mod_version}"
+displayName="EtBW4 Bright Galaxies [demo]"
+authors="ETBW_Team"
+description="EtBW4 Bright Galaxies —— Stellar Voyage 整合包主模组，基于 Unbound 重制星球维度、环境与天气系统。\\nMain mod of the Stellar Voyage modpack: planet dimensions, environments and weather systems rebuilt on Unbound."
+
+[[dependencies.etbw4_core]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+
+
+
+
+
+[[dependencies.etbw4_core]]
+modId="unbound"
+type="required"
+versionRange="[0.16,0.19)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.etbw4_core]]
+modId="curios"
+type="required"
+versionRange="[9.4,)"
+ordering="NONE"
+side="BOTH"
+
+# 整合包版本名（终端左下角展示的唯一数据源）：
+# 规范：version=1.4.x1.build_YYYYMMDD_批次（数字开头，FML 校验要求；demo 标记挪至 displayName 末尾；正式版升 4.x.x），当前 1.4.113.build_20261227_1
+#      （完整定义见开发文档「开发版本号定义规范」；demo12.1 这类小型测试版本
+#       不占新序号，排序仍为 14012，小数位忽略）。
+# Etbw4CoreMod 构造时读取并经 Etbw4Version.bind() 绑定；
+# 游戏根目录 etbw4_version.txt 存在时以文件内容为准（整合包方覆盖用），
+# 内容命中过期残留值（etbw4_demo11.1 / demo15 / demo16 / 1.1.11）时自动迁移为当前绑定值。
+[modproperties.etbw4_core]
+etbw4_versionName="1.4.113.build_20261227_1"

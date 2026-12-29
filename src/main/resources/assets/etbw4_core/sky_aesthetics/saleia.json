@@ -1,0 +1,65 @@
+{
+  "world": "etbw4:saleia",
+  "id": "etbw4_core:saleia_sky",
+  "cloud_settings": {
+    "cloud": false,
+    "cloud_height": 192
+  },
+  "fog_settings": {
+    "fog": true,
+    "fog_color": [
+      70,
+      92,
+      168
+    ]
+  },
+  "weather": false,
+  "sun": {
+    "texture": "etbw4_core:textures/sky/star_orange.png",
+    "height": 100.0,
+    "size": 68.7
+  },
+  "sky_color": {
+    "sky_color": [
+      0.1098,
+      0.149,
+      0.4,
+      1.0
+    ]
+  },
+  "stars": {
+    "vanilla": false,
+    "moving_stars": false,
+    "count": 1400,
+    "all_days_visible": false,
+    "scale": 0.05,
+    "color": [
+      200,
+      216,
+      255
+    ]
+  },
+  "sky_objects": [
+    {
+      "texture": "etbw4_core:textures/sky/moon_orsonlis.png",
+      "blend": false,
+      "size": 10.05,
+      "rotation": [
+        41.0,
+        118.0,
+        0.0
+      ],
+      "object_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "height": 100,
+      "rotation_type": "STATIC"
+    }
+  ],
+  "light_settings": {
+    "forceBrightLightmap": false,
+    "constantAmbientLight": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "level=0": { "model": "etbw4_core:block/glow_water" },
+    "level=1": { "model": "etbw4_core:block/glow_water" },
+    "level=2": { "model": "etbw4_core:block/glow_water" },
+    "level=3": { "model": "etbw4_core:block/glow_water" },
+    "level=4": { "model": "etbw4_core:block/glow_water" },
+    "level=5": { "model": "etbw4_core:block/glow_water" },
+    "level=6": { "model": "etbw4_core:block/glow_water" },
+    "level=7": { "model": "etbw4_core:block/glow_water" },
+    "level=8": { "model": "etbw4_core:block/glow_water" },
+    "level=9": { "model": "etbw4_core:block/glow_water" },
+    "level=10": { "model": "etbw4_core:block/glow_water" },
+    "level=11": { "model": "etbw4_core:block/glow_water" },
+    "level=12": { "model": "etbw4_core:block/glow_water" },
+    "level=13": { "model": "etbw4_core:block/glow_water" },
+    "level=14": { "model": "etbw4_core:block/glow_water" },
+    "level=15": { "model": "etbw4_core:block/glow_water" }
+  }
+}

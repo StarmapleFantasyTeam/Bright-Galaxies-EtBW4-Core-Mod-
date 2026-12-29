@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "etbw4_core:kausia_ash_wood"
+    }
+  ],
+  "result": {
+    "id": "etbw4_core:kausia_ash_planks",
+    "count": 4
+  }
+}

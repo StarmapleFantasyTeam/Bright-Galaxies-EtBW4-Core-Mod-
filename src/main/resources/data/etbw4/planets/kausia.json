@@ -1,0 +1,18 @@
+{
+  "system": "milky_way",
+  "level": "etbw4:kausia",
+  "name": "kausia",
+  "translatable": "planet.etbw4_core.kausia.name",
+  "orbit": "minecraft:the_end",
+  "oxygen": false,
+  "temperature": 260,
+  "distanceFromEarth": 56768650,
+  "gravity": 10.3,
+  "kind": "planet",
+  "visitable": true,
+  "textures": {
+    "planet": "etbw4_core:textures/planet/kausia.png",
+    "planet_bar": "etbw4_core:textures/planet_bar/kausia.png"
+  },
+  "systemDistanceLy": 500
+}

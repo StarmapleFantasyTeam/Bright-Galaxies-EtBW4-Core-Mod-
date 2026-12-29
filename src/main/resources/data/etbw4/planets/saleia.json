@@ -1,0 +1,18 @@
+{
+  "system": "milky_way",
+  "level": "etbw4:saleia",
+  "name": "saleia",
+  "translatable": "planet.etbw4_core.saleia.name",
+  "orbit": "minecraft:the_end",
+  "oxygen": false,
+  "temperature": 21,
+  "distanceFromEarth": 10000,
+  "gravity": 12.36,
+  "kind": "planet",
+  "visitable": true,
+  "textures": {
+    "planet": "etbw4_core:textures/planet/saleia.png",
+    "planet_bar": "etbw4_core:textures/planet_bar/saleia.png"
+  },
+  "systemDistanceLy": 10000
+}

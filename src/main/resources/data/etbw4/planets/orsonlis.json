@@ -1,0 +1,20 @@
+{
+  "system": "milky_way",
+  "level": "etbw4:orsonlis",
+  "name": "orsonlis",
+  "translatable": "planet.etbw4_core.orsonlis.name",
+  "orbit": "minecraft:the_end",
+  "oxygen": false,
+  "temperature": -67,
+  "distanceFromEarth": 10000,
+  "gravity": 5.5,
+  "kind": "moon",
+  "parent": "etbw4:saleia",
+  "visitable": true,
+  "textures": {
+    "planet": "etbw4_core:textures/planet/orsonlis.png",
+    "planet_bar": "etbw4_core:textures/planet_bar/orsonlis.png"
+  },
+  "description": "奥森利斯（Orsonlis）：萨莱娅星的巨型「科技金属」人造卫星，半径 83,000 km（约 1.19 倍木星），距地表 627,040 km，质量 95 M⊕（约 0.56G）。公转周期为萨莱娅昼夜循环的 1.34 倍（即比一昼夜慢 34%）。地表为纯铁块（minecraft:iron_block），抛光铬板 + 炮铜甲板 + 铜金面板与青色能量导管，无生命（人造天体）。非必须前往的分支星球；在奥森利斯天空中可见巨大的萨莱娅星及其冰晶星环。",
+  "systemDistanceLy": 10000
+}

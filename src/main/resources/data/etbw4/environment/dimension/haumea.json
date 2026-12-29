@@ -1,0 +1,14 @@
+{
+  "_comment": "妊神星：重力 0.4/9.81≈0.0408 相对倍数、无大气、-241℃ 归一化下限；可登陆空维度，仅冰岩地表+单群系框架。",
+  "attributes": {
+    "unbound:gameplay/gravity": 0.0408,
+    "unbound:gameplay/breathable": false,
+    "unbound:gameplay/heat": -1.0,
+    "minecraft:visual/sky_color": "#1b2233",
+    "minecraft:visual/fog_color": "#3a4258"
+  },
+  "timelines": [
+    "etbw4:haumea"
+  ],
+  "default_clock": "minecraft:overworld"
+}

@@ -1,0 +1,19 @@
+{
+  "system": "milky_way",
+  "level": "etbw4:sedna",
+  "name": "sedna",
+  "translatable": "planet.etbw4_core.sedna.name",
+  "orbit": "minecraft:the_end",
+  "oxygen": false,
+  "temperature": -261,
+  "distanceFromEarth": 12085,
+  "gravity": 0.27,
+  "kind": "planet",
+  "visitable": true,
+  "textures": {
+    "planet": "etbw4_core:textures/planet/sedna.png",
+    "planet_bar": "etbw4_core:textures/planet_bar/sedna.png"
+  },
+  "systemDistanceLy": 0,
+  "_comment": "塞德娜（90377）：内奥尔特云分离型天体，76-937 AU，-261°C，重力约 0.27 m/s²。星际引擎前置材料星。"
+}

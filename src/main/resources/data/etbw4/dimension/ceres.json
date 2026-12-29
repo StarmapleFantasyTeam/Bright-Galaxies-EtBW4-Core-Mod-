@@ -1,0 +1,11 @@
+{
+  "type": "etbw4:ceres",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "etbw4:ceres",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "etbw4:ceres_biome"
+    }
+  }
+}

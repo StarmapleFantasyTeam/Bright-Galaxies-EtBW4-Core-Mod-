@@ -1,0 +1,193 @@
+{
+  "clock": "minecraft:overworld",
+  "period_ticks": 23680,
+  "tracks": {
+    "minecraft:visual/sun_angle": {
+      "keyframes": [
+        {
+          "ticks": 11840,
+          "value": 360.0
+        },
+        {
+          "ticks": 11840,
+          "value": 0.0
+        }
+      ],
+      "ease": {
+        "cubic_bezier": [
+          0.362,
+          0.241,
+          0.638,
+          0.759
+        ]
+      }
+    },
+    "minecraft:visual/star_angle": {
+      "keyframes": [
+        {
+          "ticks": 11840,
+          "value": 360.0
+        },
+        {
+          "ticks": 11840,
+          "value": 0.0
+        }
+      ],
+      "ease": {
+        "cubic_bezier": [
+          0.362,
+          0.241,
+          0.638,
+          0.759
+        ]
+      }
+    },
+    "minecraft:visual/moon_angle": {
+      "keyframes": [
+        {
+          "ticks": 11840,
+          "value": 540.0
+        },
+        {
+          "ticks": 11840,
+          "value": 180.0
+        }
+      ],
+      "ease": {
+        "cubic_bezier": [
+          0.362,
+          0.241,
+          0.638,
+          0.759
+        ]
+      }
+    },
+    "minecraft:gameplay/sky_light_level": {
+      "keyframes": [
+        {
+          "ticks": 987,
+          "value": 1.0
+        },
+        {
+          "ticks": 11840,
+          "value": 1.0
+        },
+        {
+          "ticks": 13320,
+          "value": 0.2667
+        },
+        {
+          "ticks": 22693,
+          "value": 0.2667
+        }
+      ],
+      "modifier": "multiply"
+    },
+    "minecraft:visual/sky_light_factor": {
+      "keyframes": [
+        {
+          "ticks": 987,
+          "value": 1.0
+        },
+        {
+          "ticks": 11840,
+          "value": 1.0
+        },
+        {
+          "ticks": 13320,
+          "value": 0.36
+        },
+        {
+          "ticks": 22693,
+          "value": 0.36
+        }
+      ],
+      "modifier": "multiply"
+    },
+    "minecraft:visual/sky_light_color": {
+      "keyframes": [
+        {
+          "ticks": 987,
+          "value": "#ffffff"
+        },
+        {
+          "ticks": 11840,
+          "value": "#ffffff"
+        },
+        {
+          "ticks": 13320,
+          "value": "#292d2f"
+        },
+        {
+          "ticks": 22693,
+          "value": "#292d2f"
+        }
+      ],
+      "modifier": "multiply"
+    },
+    "minecraft:visual/sky_color": {
+      "keyframes": [
+        {
+          "ticks": 987,
+          "value": "#ffffff"
+        },
+        {
+          "ticks": 11840,
+          "value": "#ffffff"
+        },
+        {
+          "ticks": 13320,
+          "value": "#292d2f"
+        },
+        {
+          "ticks": 22693,
+          "value": "#292d2f"
+        }
+      ],
+      "modifier": "multiply"
+    },
+    "minecraft:visual/fog_color": {
+      "keyframes": [
+        {
+          "ticks": 987,
+          "value": "#ffffff"
+        },
+        {
+          "ticks": 11840,
+          "value": "#ffffff"
+        },
+        {
+          "ticks": 13320,
+          "value": "#312e33"
+        },
+        {
+          "ticks": 22693,
+          "value": "#312e33"
+        }
+      ],
+      "modifier": "multiply"
+    },
+    "minecraft:visual/star_brightness": {
+      "keyframes": [
+        {
+          "ticks": 1480,
+          "value": 0.0
+        },
+        {
+          "ticks": 11347,
+          "value": 0.0
+        },
+        {
+          "ticks": 13320,
+          "value": 0.7
+        },
+        {
+          "ticks": 22200,
+          "value": 0.7
+        }
+      ],
+      "modifier": "maximum"
+    }
+  },
+  "_hint": "比邻星 b：已知距太阳系最近的系外行星（4.24 光年）。昼长不稳定（周期 23680 tick ≈0.987 MC 日，昼夜缓慢漂移），但不完全潮汐锁定——保留昼夜交替与昼夜温差。"
+}

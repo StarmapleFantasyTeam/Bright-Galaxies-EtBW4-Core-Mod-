@@ -1,0 +1,18 @@
+{
+  "system": "milky_way",
+  "level": "etbw4:pluto",
+  "name": "pluto",
+  "translatable": "planet.etbw4_core.pluto.name",
+  "orbit": "minecraft:the_end",
+  "oxygen": false,
+  "temperature": -229,
+  "distanceFromEarth": 5750,
+  "gravity": 0.62,
+  "kind": "planet",
+  "visitable": true,
+  "textures": {
+    "planet": "etbw4_core:textures/planet/pluto.png",
+    "planet_bar": "etbw4_core:textures/planet_bar/pluto.png"
+  },
+  "systemDistanceLy": 0
+}

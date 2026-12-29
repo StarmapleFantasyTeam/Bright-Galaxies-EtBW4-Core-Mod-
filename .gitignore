@@ -1,0 +1,16 @@
+# Gradle / build outputs
+build/
+.gradle/
+out/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local compileOnly dependencies (place manually before building)
+libs/
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

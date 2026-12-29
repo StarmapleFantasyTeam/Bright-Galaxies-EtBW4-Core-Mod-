@@ -1,0 +1,69 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+showAsResourcePack=false
+
+# mixin 配置声明（FML 4.0.44 唯一识别格式：顶层 [[mixins]] 表，每项 config 键；
+# [[mods]] 内的 mixins=["..."] 列表不会被读取——14031 误改、14034.3 实锤修复）
+[[mixins]]
+config = "etbw4_mobile.mixins.json"
+
+[[mods]]
+modId="etbw4_mobile"
+version="${mod_version}"
+displayName="EtBW4 Mobile [demo]"
+authors="ETBW_Team"
+description="EtBW4 Mobile —— 面向 Android 启动器的渲染兼容与性能优化分支。\\nCompatibility and performance branch for Android launchers (Pojav / FCL)."
+
+[[dependencies.etbw4_mobile]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.etbw4_mobile]]
+modId="minecraft"
+type="required"
+versionRange="[1.21,1.22)"
+ordering="NONE"
+side="BOTH"
+
+# 主模组：可选（缺席时本分支仍可加载，仅提供检测/指令；Mixin 由插件自动跳过）
+[[dependencies.etbw4_mobile]]
+modId="etbw4_core"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+# 适配观察对象（全部可选，仅状态汇报，不做编译依赖）
+[[dependencies.etbw4_mobile]]
+modId="create"
+type="optional"
+versionRange="[6.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.etbw4_mobile]]
+modId="sable"
+type="optional"
+versionRange="[2.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.etbw4_mobile]]
+modId="sablebridge"
+type="optional"
+versionRange="[2.2,)"
+ordering="AFTER"
+side="BOTH"
+
+# levitite 着色器 VirGL 兼容覆盖：本模组资源包需排在 aeronautics 之后
+# （覆盖 assets/aeronautics/pinwheel/shaders/program/levitite/levitite.{json,vsh}）
+[[dependencies.etbw4_mobile]]
+modId="aeronautics"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="CLIENT"

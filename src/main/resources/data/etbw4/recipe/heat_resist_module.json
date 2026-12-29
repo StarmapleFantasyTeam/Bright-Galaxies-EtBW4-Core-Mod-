@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CIC",
+    "IGI",
+    "CIC"
+  ],
+  "key": {
+    "C": {
+      "item": "etbw4_core:ice_crystal"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "G": {
+      "item": "etbw4_core:galaxy_essence"
+    }
+  },
+  "result": {
+    "id": "etbw4_core:heat_resist_module",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "sound_event": {
+    "sound_id": "etbw4_core:star_voyage"
+  },
+  "description": {
+    "translate": "jukebox_song.etbw4_core.star_voyage"
+  },
+  "length_in_seconds": 195.81,
+  "comparator_output": 6
+}

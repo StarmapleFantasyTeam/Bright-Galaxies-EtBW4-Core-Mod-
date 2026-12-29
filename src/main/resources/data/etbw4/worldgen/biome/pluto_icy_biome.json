@@ -1,0 +1,46 @@
+{
+  "has_precipitation": false,
+  "temperature": -1.9,
+  "downfall": 0.0,
+  "effects": {
+    "fog_color": 7244296,
+    "sky_color": 5963416,
+    "water_color": 5329476,
+    "water_fog_color": 5197968,
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    }
+  },
+  "spawners": {
+    "monster": [],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": []
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "etbw4:pluto_nitrogen_crystal"
+    ],
+    [],
+    [],
+    []
+  ]
+}

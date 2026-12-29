@@ -1,0 +1,20 @@
+{
+  "system": "milky_way",
+  "level": "etbw4:haumea",
+  "name": "haumea",
+  "translatable": "planet.etbw4_core.haumea.name",
+  "orbit": "minecraft:the_end",
+  "oxygen": false,
+  "temperature": -241,
+  "distanceFromEarth": 6440,
+  "gravity": 0.4,
+  "kind": "planet",
+  "visitable": true,
+  "textures": {
+    "planet": "etbw4_core:textures/planet/haumea.png",
+    "planet_bar": "etbw4_core:textures/planet_bar/haumea.png"
+  },
+  "systemDistanceLy": 0,
+  "_comment": "妊神星（136108）：柯伊伯带矮行星，43 AU。3.9 小时自转甩成长椭球（约 2100×1680×1074 km），表面高反照率结晶水冰，-241°C，重力约 0.4 m/s²。拥有星环（半径约 2287 km）与两颗卫星（希亚卡、纳马卡）。可登陆空维度：仅冰岩地表+单群系框架，暂无生态/Boss/流程内容；两颗卫星维度待定。",
+  "description": "妊神星（Haumea）：柯伊伯带矮行星，-241°C，重力约 0.4 m/s²。3.9 小时一圈的高速自转把它甩成了雪茄般的长椭球，表面是高反照率的结晶水冰。带一圈细窄星环，另有两颗卫星希亚卡与纳马卡。可登陆观测站：地表目前只有结晶冰岩与冰原，尚无生态与其他内容。"
+}

@@ -1,0 +1,21 @@
+{
+  "system": "milky_way",
+  "level": "etbw4:hiiaka",
+  "name": "hiiaka",
+  "translatable": "planet.etbw4_core.hiiaka.name",
+  "orbit": "minecraft:the_end",
+  "oxygen": false,
+  "temperature": -240,
+  "distanceFromEarth": 6440,
+  "gravity": 0.4,
+  "kind": "moon",
+  "parent": "etbw4:haumea",
+  "visitable": false,
+  "textures": {
+    "planet": "etbw4_core:textures/planet/hiiaka.png",
+    "planet_bar": "etbw4_core:textures/planet_bar/hiiaka.png"
+  },
+  "systemDistanceLy": 0,
+  "_comment": "希亚卡（Hiʻiaka）：妊神星最大卫星（半径约 160-195 km，半径 175 km 计），轨道半径约 49,900 km，公转周期 49.9 日，表面以水冰为主略偏红。轻量实装：仅望远镜观测天体。",
+  "description": "希亚卡（Hiʻiaka）：妊神星最大的卫星，半径约 175 km，轨道半径约 49,900 km（公转 49.9 日）。表面覆盖水冰、略偏红——夏威夷生育女神之名，与母星命名同源。"
+}

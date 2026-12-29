@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "etbw4_core:block/kausia_ash_wood",
+    "side": "etbw4_core:block/kausia_ash_wood"
+  }
+}

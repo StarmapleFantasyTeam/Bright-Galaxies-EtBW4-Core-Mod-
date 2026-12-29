@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "etbw4_core:block/saleia_firefly_ground",
+    "down": "etbw4_core:block/saleia_firefly_ground_bottom",
+    "up": "etbw4_core:block/saleia_firefly_ground",
+    "north": "etbw4_core:block/saleia_firefly_ground_side",
+    "south": "etbw4_core:block/saleia_firefly_ground_side",
+    "east": "etbw4_core:block/saleia_firefly_ground_side",
+    "west": "etbw4_core:block/saleia_firefly_ground_side"
+  }
+}

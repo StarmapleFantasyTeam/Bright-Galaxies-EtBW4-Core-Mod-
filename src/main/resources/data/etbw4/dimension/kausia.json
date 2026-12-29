@@ -1,0 +1,49 @@
+{
+  "type": "etbw4:kausia",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "etbw4:kausia",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "large_biomes": false,
+      "biomes": [
+        {
+          "biome": "etbw4:kausia_biome",
+          "parameters": {
+            "temperature": 0.0,
+            "humidity": 0.0,
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "depth": 0.0,
+            "weirdness": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "etbw4:kausia_flame_plain",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": -0.5,
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "depth": 0.0,
+            "weirdness": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "etbw4:kausia_ash_forest",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": -0.5,
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "depth": 0.0,
+            "weirdness": 0.0,
+            "offset": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

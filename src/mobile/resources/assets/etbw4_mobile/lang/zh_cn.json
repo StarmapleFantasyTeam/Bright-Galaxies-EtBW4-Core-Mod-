@@ -1,0 +1,16 @@
+{
+  "etbw4mobile.cmd.set": "已设置 %s = %s",
+  "etbw4mobile.cmd.invalid_mode": "无效取值 %s（可选：%s）",
+  "etbw4mobile.status.header": "EtBW4 Mobile 状态（v%s）",
+  "etbw4mobile.status.platform.mobile": "平台：移动端（Android · %s）",
+  "etbw4mobile.status.platform.desktop": "平台：桌面端",
+  "etbw4mobile.status.gpu.unknown": "GPU：未知（渲染上下文未就绪）",
+  "etbw4mobile.status.gpu": "GPU：%s · 标记 %s",
+  "etbw4mobile.status.shader": "着色器策略：%s · PostChain %s",
+  "etbw4mobile.status.shader.blocked": "已拦截",
+  "etbw4mobile.status.shader.allowed": "放行",
+  "etbw4mobile.status.holo": "全息动画分级：%s",
+  "etbw4mobile.status.holo.native": "跟随主模组默认",
+  "etbw4mobile.status.deps": "依赖：%s",
+  "etbw4mobile.hint.sablebridge_missing": "[EtBW4 Mobile] 检测到 Sable 物理前置但缺少 SableBridge：Android 端需安装 SableBridge 2.2+ 才能加载 Rapier 原生库（否则 Aeronautics 无法运行）。"
+}

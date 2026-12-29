@@ -1,0 +1,47 @@
+{
+  "world": "etbw4:brotia",
+  "id": "etbw4_core:brotia_sky",
+  "cloud_settings": {
+    "cloud": false,
+    "cloud_height": 192
+  },
+  "fog_settings": {
+    "fog": true,
+    "fog_color": [
+      168,
+      192,
+      70
+    ]
+  },
+  "weather": false,
+  "sun": {
+    "texture": "etbw4_core:textures/sky/star_yellow.png",
+    "height": 100.0,
+    "size": 80.8
+  },
+  "sky_color": {
+    "sky_color": [
+      0.3686,
+      0.4549,
+      0.1412,
+      1.0
+    ]
+  },
+  "stars": {
+    "vanilla": false,
+    "moving_stars": false,
+    "count": 700,
+    "all_days_visible": false,
+    "scale": 0.05,
+    "color": [
+      226,
+      240,
+      168
+    ]
+  },
+  "sky_objects": [],
+  "light_settings": {
+    "forceBrightLightmap": false,
+    "constantAmbientLight": false
+  }
+}

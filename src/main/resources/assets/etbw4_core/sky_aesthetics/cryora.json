@@ -1,0 +1,60 @@
+{
+  "world": "etbw4:cryora",
+  "id": "etbw4_core:cryora_sky",
+  "cloud_settings": {
+    "cloud": false,
+    "cloud_height": 192
+  },
+  "fog_settings": {
+    "fog": true,
+    "fog_color": [
+      104,
+      128,
+      156
+    ]
+  },
+  "weather": false,
+  "sky_color": {
+    "sky_color": [
+      0.251,
+      0.3373,
+      0.4706,
+      1.0
+    ]
+  },
+  "stars": {
+    "vanilla": false,
+    "moving_stars": false,
+    "count": 2200,
+    "all_days_visible": false,
+    "scale": 0.05,
+    "color": [
+      191,
+      212,
+      255
+    ]
+  },
+  "sky_objects": [
+    {
+      "texture": "etbw4_core:textures/sky/star_gas.png",
+      "blend": true,
+      "size": 29.65,
+      "rotation": [
+        48.0,
+        160.0,
+        0.0
+      ],
+      "object_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "height": 100,
+      "rotation_type": "STATIC"
+    }
+  ],
+  "light_settings": {
+    "forceBrightLightmap": false,
+    "constantAmbientLight": false
+  }
+}

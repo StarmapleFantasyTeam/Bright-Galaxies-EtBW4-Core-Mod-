@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "sfmod.etbw4.core.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "sfmod.etbw4.core.mixin.compat.CreateEnergyCompatPlugin",
+  "mixins": [
+    "compat.CreateEnergyCompatHandlerMixin",
+    "compat.CreateEnergyCompatPushMixin",
+    "AtlasBossGroupMixin"
+  ],
+  "client": [
+    "AdvancementToastAccessor",
+    "CameraAccessor",
+    "ToastComponentMixin",
+    "client.UnboundSkiesAccessor",
+    "client.UnboundJournalAppendMixin",
+    "client.InventoryScreenMixin",
+    "client.JukeboxLanguageMixin",
+    "client.GlobeNightMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

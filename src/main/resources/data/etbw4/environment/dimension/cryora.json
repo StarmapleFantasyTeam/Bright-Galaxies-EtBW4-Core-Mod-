@@ -1,0 +1,14 @@
+{
+  "_comment": "demo37.0 Unbound 重制版：星球环境属性（gravity m/s²→倍数 / breathable←oxygen / heat←temperature 归一化）。etbw4 天气系统（烈焰雨/寒涡风暴等）双轨保留，属性值不变。",
+  "attributes": {
+    "unbound:gameplay/gravity": 1.0999,
+    "unbound:gameplay/breathable": false,
+    "unbound:gameplay/heat": -0.959,
+    "minecraft:visual/sky_color": "#405678",
+    "minecraft:visual/fog_color": "#68809c"
+  },
+  "timelines": [
+    "etbw4:cryora"
+  ],
+  "default_clock": "minecraft:overworld"
+}

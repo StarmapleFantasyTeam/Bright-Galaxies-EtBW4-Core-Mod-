@@ -1,0 +1,11 @@
+{
+  "type": "etbw4:titan",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "etbw4:titan",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "etbw4:titan_biome"
+    }
+  }
+}

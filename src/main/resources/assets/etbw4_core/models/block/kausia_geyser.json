@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "etbw4_core:block/kausia_geyser_top",
+    "side": "etbw4_core:block/kausia_flame_plain_rock",
+    "bottom": "etbw4_core:block/kausia_flame_plain_rock"
+  }
+}

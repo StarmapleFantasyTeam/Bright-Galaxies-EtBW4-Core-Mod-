@@ -1,0 +1,11 @@
+{
+  "type": "etbw4:orsonlis",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "etbw4:orsonlis",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "etbw4:orsonlis_biome"
+    }
+  }
+}

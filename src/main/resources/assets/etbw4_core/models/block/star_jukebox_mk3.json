@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "etbw4_core:block/star_jukebox_mk3_top",
+    "bottom": "etbw4_core:block/star_jukebox_mk3_bottom",
+    "side": "etbw4_core:block/star_jukebox_mk3_side"
+  }
+}

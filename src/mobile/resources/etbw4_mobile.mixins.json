@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "sfmod.etbw4.mobile.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "sfmod.etbw4.mobile.mixin.Etbw4MobileMixinPlugin",
+  "client": [
+    "MixinPlanetShaderHandler",
+    "MixinRapier3D"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

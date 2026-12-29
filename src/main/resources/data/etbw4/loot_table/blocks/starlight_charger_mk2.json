@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "name": "etbw4_core:starlight_charger_mk2",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "etbw4_core:starlight_charger_mk2"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

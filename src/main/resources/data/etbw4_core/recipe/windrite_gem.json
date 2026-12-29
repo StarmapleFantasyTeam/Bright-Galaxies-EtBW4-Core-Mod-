@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": {
+      "item": "etbw4_core:windrite_shards"
+    }
+  },
+  "result": {
+    "id": "etbw4_core:windrite_gem",
+    "count": 1
+  }
+}

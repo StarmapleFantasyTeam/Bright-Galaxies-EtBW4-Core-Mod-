@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "GMG",
+    " E "
+  ],
+  "key": {
+    "E": { "item": "etbw4_core:galaxy_essence" },
+    "G": { "item": "etbw4_core:star_core" },
+    "M": { "item": "etbw4_core:star_jukebox_mk2" }
+  },
+  "result": { "id": "etbw4_core:star_jukebox_mk3", "count": 1 }
+}

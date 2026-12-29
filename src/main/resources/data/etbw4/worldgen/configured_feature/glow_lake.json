@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:lake",
+  "config": {
+    "barrier": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "etbw4_core:saleia_rock"
+      }
+    },
+    "fluid": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "etbw4_core:glow_water",
+        "Properties": {
+          "level": "0"
+        }
+      }
+    }
+  }
+}

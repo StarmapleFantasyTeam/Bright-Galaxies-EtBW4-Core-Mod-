@@ -1,0 +1,25 @@
+{
+  "type": "etbw4:haumea",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "etbw4:haumea",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "large_biomes": false,
+      "biomes": [
+        {
+          "biome": "etbw4:haumea_biome",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.0,
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "depth": 0.0,
+            "weirdness": 0.0,
+            "offset": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

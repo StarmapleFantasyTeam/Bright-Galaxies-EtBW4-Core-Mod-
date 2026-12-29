@@ -1,0 +1,21 @@
+{
+  "system": "milky_way",
+  "level": "etbw4:namaka",
+  "name": "namaka",
+  "translatable": "planet.etbw4_core.namaka.name",
+  "orbit": "minecraft:the_end",
+  "oxygen": false,
+  "temperature": -240,
+  "distanceFromEarth": 6440,
+  "gravity": 0.3,
+  "kind": "moon",
+  "parent": "etbw4:haumea",
+  "visitable": false,
+  "textures": {
+    "planet": "etbw4_core:textures/planet/namaka.png",
+    "planet_bar": "etbw4_core:textures/planet_bar/namaka.png"
+  },
+  "systemDistanceLy": 0,
+  "_comment": "纳马卡（Namaka）：妊神星内轨卫星（半径约 85-130 km，中值 105 km 计），轨道半径约 25,600 km，公转周期 18.3 日，灰色偏蓝的冰面。轻量实装：仅望远镜观测天体。",
+  "description": "纳马卡（Namaka）：妊神星的内轨卫星，半径约 105 km，轨道半径约 25,600 km（公转 18.3 日）。灰蓝调冰面的小天体——夏威夷海洋女神之名。"
+}

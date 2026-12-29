@@ -1,0 +1,47 @@
+{
+  "world": "etbw4:ceres",
+  "id": "etbw4_core:ceres_sky",
+  "cloud_settings": {
+    "cloud": false,
+    "cloud_height": 192
+  },
+  "fog_settings": {
+    "fog": true,
+    "fog_color": [
+      112,
+      120,
+      130
+    ]
+  },
+  "weather": false,
+  "sun": {
+    "texture": "etbw4_core:textures/sky/star_yellow.png",
+    "height": 100.0,
+    "size": 40.9
+  },
+  "sky_color": {
+    "sky_color": [
+      0.2902,
+      0.3216,
+      0.3608,
+      1.0
+    ]
+  },
+  "stars": {
+    "vanilla": false,
+    "moving_stars": false,
+    "count": 2100,
+    "all_days_visible": false,
+    "scale": 0.05,
+    "color": [
+      221,
+      228,
+      238
+    ]
+  },
+  "sky_objects": [],
+  "light_settings": {
+    "forceBrightLightmap": false,
+    "constantAmbientLight": false
+  }
+}

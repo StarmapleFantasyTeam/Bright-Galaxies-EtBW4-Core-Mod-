@@ -1,0 +1,82 @@
+{
+  "world": "etbw4:proxima_b",
+  "id": "etbw4_core:proxima_b_sky",
+  "cloud_settings": {
+    "cloud": false,
+    "cloud_height": 192
+  },
+  "fog_settings": {
+    "fog": true,
+    "fog_color": [
+      138,
+      92,
+      72
+    ]
+  },
+  "weather": false,
+  "sun": {
+    "texture": "etbw4_core:textures/sky/star_red_dwarf.png",
+    "height": 100.0,
+    "size": 48.0
+  },
+  "sky_color": {
+    "sky_color": [
+      0.3608,
+      0.2353,
+      0.2039,
+      1.0
+    ]
+  },
+  "stars": {
+    "vanilla": false,
+    "moving_stars": false,
+    "count": 2400,
+    "all_days_visible": false,
+    "scale": 0.05,
+    "color": [
+      255,
+      200,
+      176
+    ]
+  },
+  "sky_objects": [
+    {
+      "texture": "etbw4_core:textures/sky/star_yellow.png",
+      "blend": true,
+      "size": 3.65,
+      "rotation": [
+        33.0,
+        292.0,
+        0.0
+      ],
+      "object_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "height": 100,
+      "rotation_type": "STATIC"
+    },
+    {
+      "texture": "etbw4_core:textures/sky/star_yellow.png",
+      "blend": true,
+      "size": 2.95,
+      "rotation": [
+        27.0,
+        299.0,
+        0.0
+      ],
+      "object_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "height": 100,
+      "rotation_type": "STATIC"
+    }
+  ],
+  "light_settings": {
+    "forceBrightLightmap": false,
+    "constantAmbientLight": false
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "world": "etbw4:pluto",
+  "id": "etbw4_core:pluto_sky",
+  "cloud_settings": {
+    "cloud": false,
+    "cloud_height": 192
+  },
+  "fog_settings": {
+    "fog": true,
+    "fog_color": [
+      156,
+      166,
+      180
+    ]
+  },
+  "weather": false,
+  "sun": {
+    "texture": "etbw4_core:textures/sky/star_yellow.png",
+    "height": 100.0,
+    "size": 27.3
+  },
+  "sky_color": {
+    "sky_color": [
+      0.4157,
+      0.4549,
+      0.5176,
+      1.0
+    ]
+  },
+  "stars": {
+    "vanilla": false,
+    "moving_stars": false,
+    "count": 2400,
+    "all_days_visible": false,
+    "scale": 0.05,
+    "color": [
+      221,
+      230,
+      240
+    ]
+  },
+  "sky_objects": [
+    {
+      "texture": "etbw4_core:textures/sky/moon_charon.png",
+      "blend": false,
+      "size": 6.13,
+      "rotation": [
+        38.0,
+        60.0,
+        0.0
+      ],
+      "object_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "height": 100,
+      "rotation_type": "STATIC"
+    }
+  ],
+  "light_settings": {
+    "forceBrightLightmap": false,
+    "constantAmbientLight": false
+  }
+}

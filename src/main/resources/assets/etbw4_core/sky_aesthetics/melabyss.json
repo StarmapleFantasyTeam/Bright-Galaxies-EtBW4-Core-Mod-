@@ -1,0 +1,47 @@
+{
+  "world": "etbw4:melabyss",
+  "id": "etbw4_core:melabyss_sky",
+  "cloud_settings": {
+    "cloud": false,
+    "cloud_height": 192
+  },
+  "fog_settings": {
+    "fog": true,
+    "fog_color": [
+      255,
+      180,
+      200
+    ]
+  },
+  "weather": false,
+  "sun": {
+    "texture": "etbw4_core:textures/sky/star_yellow.png",
+    "height": 100.0,
+    "size": 68.2
+  },
+  "sky_color": {
+    "sky_color": [
+      0.9098,
+      0.4784,
+      0.651,
+      1.0
+    ]
+  },
+  "stars": {
+    "vanilla": false,
+    "moving_stars": false,
+    "count": 1500,
+    "all_days_visible": false,
+    "scale": 0.05,
+    "color": [
+      255,
+      216,
+      230
+    ]
+  },
+  "sky_objects": [],
+  "light_settings": {
+    "forceBrightLightmap": false,
+    "constantAmbientLight": false
+  }
+}

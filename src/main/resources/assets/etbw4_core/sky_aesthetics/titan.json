@@ -1,0 +1,65 @@
+{
+  "world": "etbw4:titan",
+  "id": "etbw4_core:titan_sky",
+  "cloud_settings": {
+    "cloud": false,
+    "cloud_height": 192
+  },
+  "fog_settings": {
+    "fog": true,
+    "fog_color": [
+      184,
+      114,
+      60
+    ]
+  },
+  "weather": false,
+  "sun": {
+    "texture": "etbw4_core:textures/sky/star_yellow.png",
+    "height": 100.0,
+    "size": 47.9
+  },
+  "sky_color": {
+    "sky_color": [
+      0.4784,
+      0.3059,
+      0.1725,
+      1.0
+    ]
+  },
+  "stars": {
+    "vanilla": false,
+    "moving_stars": false,
+    "count": 900,
+    "all_days_visible": false,
+    "scale": 0.05,
+    "color": [
+      224,
+      192,
+      144
+    ]
+  },
+  "sky_objects": [
+    {
+      "texture": "etbw4_core:textures/sky/star_gas.png",
+      "blend": true,
+      "size": 8.27,
+      "rotation": [
+        44.0,
+        130.0,
+        0.0
+      ],
+      "object_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "height": 100,
+      "rotation_type": "STATIC"
+    }
+  ],
+  "light_settings": {
+    "forceBrightLightmap": false,
+    "constantAmbientLight": false
+  }
+}

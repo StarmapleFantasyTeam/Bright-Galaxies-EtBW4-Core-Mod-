@@ -1,0 +1,97 @@
+{
+  "kausia_music": {
+    "subtitle": "etbw4.sound.kausia_music",
+    "sounds": [
+      {
+        "name": "etbw4_core:kausia_music",
+        "stream": true
+      }
+    ]
+  },
+  "achievement": {
+    "subtitle": "etbw4.sound.achievement",
+    "sounds": [
+      {
+        "name": "etbw4_core:achievement",
+        "stream": false
+      }
+    ]
+  },
+  "achievement_task": {
+    "subtitle": "etbw4.sound.achievement_task",
+    "sounds": [
+      {
+        "name": "etbw4_core:achievement_task",
+        "stream": false
+      }
+    ]
+  },
+  "star_voyage": {
+    "sounds": [
+      {
+        "name": "etbw4_core:star_voyage",
+        "stream": true
+      }
+    ]
+  },
+  "star_voyage_en": {
+    "sounds": [
+      {
+        "name": "etbw4_core:star_voyage_en",
+        "stream": true
+      }
+    ]
+  },
+  "star_voyage_ru": {
+    "sounds": [
+      {
+        "name": "etbw4_core:star_voyage_ru",
+        "stream": true
+      }
+    ]
+  },
+  "silver_fall_music": {
+    "sounds": [
+      {
+        "name": "etbw4_core:silver_fall_music",
+        "stream": true
+      }
+    ]
+  },
+  "theme_starry_quest": {
+    "sounds": [{ "name": "etbw4_core:theme_starry_quest", "stream": true }]
+  },
+  "theme_starry_quest_en": {
+    "sounds": [{ "name": "etbw4_core:theme_starry_quest_en", "stream": true }]
+  },
+  "glacio_warps": {
+    "sounds": [{ "name": "etbw4_core:glacio_warps", "stream": true }]
+  },
+  "glacio_warps_en": {
+    "sounds": [{ "name": "etbw4_core:glacio_warps_en", "stream": true }]
+  },
+  "glacio_warps_variation": {
+    "sounds": [{ "name": "etbw4_core:glacio_warps_variation", "stream": true }]
+  },
+  "10000ly_away": {
+    "sounds": [{ "name": "etbw4_core:10000ly_away", "stream": true }]
+  },
+  "10000ly_away_en": {
+    "sounds": [{ "name": "etbw4_core:10000ly_away_en", "stream": true }]
+  },
+  "kausia_boss_music": {
+    "sounds": [{ "name": "etbw4_core:kausia_boss_music", "stream": true }]
+  },
+  "brotia_boss_music": {
+    "sounds": [{ "name": "etbw4_core:brotia_boss_music", "stream": true }]
+  },
+  "cryora_vortex_storm": {
+    "sounds": [{ "name": "etbw4_core:cryora_vortex_storm", "stream": true }]
+  },
+  "ending_beyond_stellaris": {
+    "sounds": [{ "name": "etbw4_core:ending_beyond_stellaris", "stream": true }]
+  },
+  "ending_sail_stars": {
+    "sounds": [{ "name": "etbw4_core:ending_sail_stars", "stream": true }]
+  }
+}

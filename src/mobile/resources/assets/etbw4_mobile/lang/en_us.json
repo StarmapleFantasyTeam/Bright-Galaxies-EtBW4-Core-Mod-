@@ -1,0 +1,16 @@
+{
+  "etbw4mobile.cmd.set": "Set %s = %s",
+  "etbw4mobile.cmd.invalid_mode": "Invalid value %s (allowed: %s)",
+  "etbw4mobile.status.header": "EtBW4 Mobile status (v%s)",
+  "etbw4mobile.status.platform.mobile": "Platform: mobile (Android · %s)",
+  "etbw4mobile.status.platform.desktop": "Platform: desktop",
+  "etbw4mobile.status.gpu.unknown": "GPU: unknown (render context not ready)",
+  "etbw4mobile.status.gpu": "GPU: %s · flags %s",
+  "etbw4mobile.status.shader": "Shader strategy: %s · PostChain %s",
+  "etbw4mobile.status.shader.blocked": "blocked",
+  "etbw4mobile.status.shader.allowed": "allowed",
+  "etbw4mobile.status.holo": "Holographic tier: %s",
+  "etbw4mobile.status.holo.native": "follows main mod default",
+  "etbw4mobile.status.deps": "Dependencies: %s",
+  "etbw4mobile.hint.sablebridge_missing": "[EtBW4 Mobile] Sable physics present but SableBridge missing: install SableBridge 2.2+ on Android to load Rapier natives (otherwise Aeronautics won't run)."
+}

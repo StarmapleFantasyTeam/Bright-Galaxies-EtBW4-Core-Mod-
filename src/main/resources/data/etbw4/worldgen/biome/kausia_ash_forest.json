@@ -1,0 +1,50 @@
+{
+  "has_precipitation": false,
+  "temperature": 2.0,
+  "downfall": 0.4,
+  "effects": {
+    "fog_color": 15245419,
+    "sky_color": 13785390,
+    "water_color": 14833698,
+    "water_fog_color": 5246981,
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    }
+  },
+  "spawners": {
+    "monster": [],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": []
+  },
+  "features": [
+    [],
+    [
+      "etbw4:kausia_small_lava_lake",
+      "etbw4:kausia_lava_lake",
+      "etbw4:kausia_volcano"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "etbw4:kausia_ash_ecology"
+    ],
+    []
+  ]
+}

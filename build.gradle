@@ -1,0 +1,170 @@
+// ============================================================
+//  EtBW4 Bright Galaxies · Stellar Voyage 整合包  (etbw4_core / build demo1.4.111.build_20261224_2 · Unbound 重制版)
+//  技术栈：Minecraft 1.21.1 NeoForge + Unbound（航行/星图/环境）+ Curios
+//  demo37.3：塞德娜（太阳系最后一站 · 星际引擎前置材料星）+ 奥尔特云环境带
+//            （彗核冰 + CLUSTER 深空天象异象式发现）；天空渲染双轨——
+//            默认走 unbound 环境系统（environment + timeline），自研
+//            Etbw4SkyProfile 改由 client 配置 legacy_sky_profiles 启用。
+//  demo37.1：距离双字段（systemDistanceLy 恒星系光年 / distanceFromEarth 轨道精确公里）、
+//            glacia→senleer（青绿+浅黄 13% 气巨）、proxima_b→glacio（霜原星取代比邻星b）、
+//            cryora 母行星改挂 senleer；星图轨道与燃料档改按光年定档。
+//  demo37.2：etbw4 全部天体接入 Unbound 星志书「天体」页（Sky.body + 书页节点 + 贴图/语言）。
+//  demo37.0：自研飞船/跃迁/虫洞系统整体移除，跨维度航行由 Unbound 深空
+//  航线承担；Create / Aeronautics / Stellaris / AeroWarptics 前置全部取消。
+//  重要：本工程需在可访问 maven.neoforged.net 的环境编译（详见 README）。
+//        国内网络请在 gradle.properties 或下方 repositories 配置镜像。
+// ============================================================
+plugins {
+    id 'java'
+    // NeoForge moddev 插件（版本需与 NeoForge 本体匹配，若本地报错请改用最新 2.0.x）
+    id 'net.neoforged.moddev' version '2.0.92'
+}
+
+version = '1.4.113.build_20261227_1'
+group = 'sfmod.etbw4'
+base { archivesName = 'etbw4_core' }
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+    withSourcesJar()
+}
+
+// ModDevGradle 2.x：NeoForge 版本通过扩展声明（原工程遗漏了本块，
+// 仅靠 implementation 依赖无法激活 moddev 环境）
+neoForge {
+    version = '21.1.249'
+    // AT：开放 GameRenderer.postEffect（demo19.1 星球自定义后处理着色器）
+    accessTransformers = [file('src/main/resources/META-INF/accesstransformer.cfg')]
+}
+
+repositories {
+    // —— 国内可用镜像（替代 Maven Central / Gradle Plugin Portal）——
+    maven { url = 'https://maven.aliyun.com/repository/public' }
+    maven { url = 'https://maven.aliyun.com/repository/central' }
+    maven { url = 'https://maven.aliyun.com/repository/gradle-plugin' }
+    // —— NeoForge 官方仓库镜像（maven.neoforged.net 被 DNS 污染时的回退；
+    //    另已在 /etc/hosts 将 maven.neoforged.net 指向本地代理转发至本镜像）——
+    maven { url = 'https://neoforged.forgecdn.net/releases/' }
+    // —— 各模组官方仓库 ——
+    maven { url = 'https://maven.createmod.net' }              // （Create 系仓库保留备用）
+    maven { url = 'https://www.cursemaven.com/' }              // （CurseForge 备用）
+    maven { url = 'https://maven.theillusivec4.top/' }         // Curios
+    maven { url = 'https://cursemaven.com/' }                  // 备用 Curse 镜像
+}
+
+dependencies {
+    // NeoForge 1.21.1（坐标原工程误写为 net.neoforged.neoforge:21.1.249，已修正）
+    implementation 'net.neoforged:neoforge:21.1.249'
+
+    // Curios 9.4.2（NeoForge 1.21.1）—— API jar 走本地 libs（源码仅引用
+    // top.theillusivec4.curios.api.CuriosApi；官方 maven 已停更现代版本，
+    // 故从 Modrinth 取 9.4.2+1.21.1 的 -api.jar，compileOnly 即可）
+    compileOnly files('libs/curios-neoforge-9.4.2+1.21.1-api.jar')
+
+    // Unbound 0.15.4（NeoForge 1.21.1，moltea）—— 航行 / 星图 / 环境框架（demo37.0 必须）
+    // 本地完整 jar compileOnly：仅直接引用 api 包（UnboundAddon / Travel /
+    // DestinationSpec / Craft / TravelEvents）；运行时玩家侧需安装 Unbound
+    // （其自身声明依赖 NeoForge 21.1.265+ 与 GeckoLib 4.9.3+）。
+    compileOnly files('libs/unbound-neoforge-1.21.1-0.18.2.jar')
+
+    // GeckoLib 4.9.3（demo37.2）：Unbound RocketEntity 继承 GeoEntity，
+    // 通信模块安装检测（CommModuleHandler）引用 RocketEntity 时需要其父类可解析
+    compileOnly files('libs/geckolib-neoforge-1.21.1-4.9.3.jar')
+
+    // demo37.0：Create / Create:Aeronautics / Stellaris / AeroWarptics / alcubierre
+    // 全部移出编译与运行时依赖，机械动力与航空学不再作为前置。
+
+    // 编译期可选前置（保持向后兼容）
+    // compileOnly files('libs/cinematic_subtitles.jar')
+}
+
+// 资源文件中的占位符替换（mods.toml 等）
+processResources {
+    def props = [mod_id: 'etbw4_core', mod_name: 'EtBW4 Bright Galaxies',
+                 mod_version: project.version, minecraft_version: '1.21.1',
+                 forge_version: '21.1.249']
+    inputs.properties props
+    filteringCharset = 'UTF-8'
+    filesMatching('META-INF/neoforge.mods.toml') { expand props }
+    filesMatching('META-INF/mods.toml') { expand props }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+// 交付用清晰命名：build/release/etbw4_core-<version>.jar
+tasks.register('releaseJar', Copy) {
+    dependsOn jar
+    from jar.archiveFile.get().asFile
+    into layout.buildDirectory.dir('release')
+    rename { "etbw4_core-demo${project.version}.jar" }
+}
+
+// ============================================================
+//  EtBW4 Mobile 分支（独立 jar · Pojav/FCL 移动端兼容优化）
+//  —— 独立 source set，共享主源集的 ModDevGradle 编译环境
+//     （单一 neoForm 引导，离线可构建），产出独立 mixin jar。
+// ============================================================
+sourceSets {
+    mobile {
+        java { srcDir 'src/mobile/java' }
+        resources { srcDir 'src/mobile/resources' }
+    }
+}
+// 移动端源集共享主源集的编译环境（单一 neoForm 引导、离线可构建），
+// 并依赖主模组已编译产物（引用 etbw4_core 的 HoloAnimPolicy 等类）。
+sourceSets.mobile.compileClasspath += sourceSets.main.compileClasspath
+sourceSets.mobile.compileClasspath += sourceSets.main.output
+sourceSets.mobile.runtimeClasspath += sourceSets.main.runtimeClasspath
+sourceSets.mobile.runtimeClasspath += sourceSets.main.output
+
+// 移动端编译需在主模组编译完成后进行
+tasks.named('compileMobileJava') { dependsOn 'compileJava' }
+
+tasks.register('mobileJar', Jar) {
+    description = 'EtBW4 Mobile 分支独立 jar（移动端兼容优化）'
+    archiveBaseName = 'etbw4_mobile'
+    archiveVersion = project.version
+    from sourceSets.mobile.output
+}
+
+// 交付用清晰命名：build/release/etbw4_mobile-14036.3.jar（build 保持 14036，demo 子序号 .3）
+tasks.register('mobileReleaseJar', Copy) {
+    dependsOn mobileJar
+    from mobileJar.archiveFile.get().asFile
+    into layout.buildDirectory.dir('release')
+    rename { "etbw4_mobile-demo${project.version}.jar" }
+}
+
+// 资源/打包去重：移动端源集经 NeoForge moddev 处理时，resources 会被写入同一
+// Copy 规范两次（java 插件基线与 moddev 源集处理各一次），导致同名条目
+// “META-INF/neoforge.mods.toml is a duplicate”。保留移动端自有的那一份即可。
+tasks.named('processMobileResources') {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+// 移动端 mods.toml 版本号占位符展开（与主源集同源，避免硬编码漂移）
+tasks.named('processMobileResources') {
+    def props = [mod_version: project.version]
+    inputs.properties props
+    filesMatching('META-INF/neoforge.mods.toml') { expand props }
+}
+tasks.named('mobileJar') {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+// ============================================================
+// 网络受限环境仓库重定向（与 etbw4-minigame 同款：ModDevGradle 以 sortFirst
+// 注入官方仓库并置于最前，直连 maven.neoforged.net 不可达；按仓库名改写到镜像）。
+// minecraft-dependencies 等工件发布在 mojang-meta 路径下，forgecdn 有镜像。
+// 在可直连官方源的环境里可删除本段。
+// ============================================================
+repositories.matching { it.name == 'NeoForged Releases' }.configureEach { repo ->
+    repo.url = uri('https://neoforged.forgecdn.net/releases/')
+}
+repositories.matching { it.name == 'Mojang Meta' }.configureEach { repo ->
+    repo.url = uri('https://neoforged.forgecdn.net/mojang-meta/')
+}
+

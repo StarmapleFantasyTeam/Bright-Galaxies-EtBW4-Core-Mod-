@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "etbw4_core:block/kausia_ash_wood"
+    },
+    "axis=x": {
+      "model": "etbw4_core:block/kausia_ash_wood",
+      "x": 90
+    },
+    "axis=z": {
+      "model": "etbw4_core:block/kausia_ash_wood",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

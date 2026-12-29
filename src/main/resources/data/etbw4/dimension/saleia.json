@@ -1,0 +1,19 @@
+{
+  "type": "etbw4:saleia",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "etbw4:saleia",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "large_biomes": false,
+      "biomes": [
+        { "biome": "etbw4:saleia_azure",   "parameters": { "temperature": -1.0, "humidity": 0.0, "continentalness": 0.0, "erosion": 0.0, "depth": 0.0, "weirdness": 0.0, "offset": 0.0 } },
+        { "biome": "etbw4:saleia_amber",   "parameters": { "temperature": -0.6, "humidity": 0.0, "continentalness": 0.0, "erosion": 0.0, "depth": 0.0, "weirdness": 0.0, "offset": 0.0 } },
+        { "biome": "etbw4:saleia_silver",  "parameters": { "temperature": -0.2, "humidity": 0.0, "continentalness": 0.0, "erosion": 0.0, "depth": 0.0, "weirdness": 0.0, "offset": 0.0 } },
+        { "biome": "etbw4:saleia_verdant", "parameters": { "temperature": 0.2,  "humidity": 0.0, "continentalness": 0.0, "erosion": 0.0, "depth": 0.0, "weirdness": 0.0, "offset": 0.0 } },
+        { "biome": "etbw4:saleia_firefly", "parameters": { "temperature": 0.6,  "humidity": 0.0, "continentalness": 0.0, "erosion": 0.0, "depth": 0.0, "weirdness": 0.0, "offset": 0.0 } },
+        { "biome": "etbw4:saleia_glass",   "parameters": { "temperature": 1.0,  "humidity": 0.0, "continentalness": 0.0, "erosion": 0.0, "depth": 0.0, "weirdness": 0.0, "offset": 0.0 } }
+      ]
+    }
+  }
+}

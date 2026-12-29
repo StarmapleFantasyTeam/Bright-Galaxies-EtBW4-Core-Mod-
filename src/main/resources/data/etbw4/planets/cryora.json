@@ -1,0 +1,20 @@
+{
+  "system": "milky_way",
+  "level": "etbw4:cryora",
+  "name": "cryora",
+  "translatable": "planet.etbw4_core.cryora.name",
+  "orbit": "minecraft:the_end",
+  "oxygen": false,
+  "temperature": -220,
+  "distanceFromEarth": 1433533800,
+  "gravity": 10.79,
+  "kind": "moon",
+  "parent": "etbw4:senleer",
+  "visitable": true,
+  "textures": {
+    "planet": "etbw4_core:textures/planet/cryora.png",
+    "planet_bar": "etbw4_core:textures/planet_bar/cryora.png"
+  },
+  "description": "寒涡星（Cryora）：围绕气态巨行星森勒尔（Senleer）公转的冰霜卫星，天空中可见巨大的母行星及其青绿与浅黄相间的条纹云带。地表 -220°C，0.26× 超稀薄大气（微量氮气，V6.4 已废弃旧 18 atm 设定），生存需抗寒模块；水源淡化效率 26%，视野缩小 12%（冰雹天气再缩小 20%）。",
+  "systemDistanceLy": 500
+}
